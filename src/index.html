@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/png" href="./assets/letter-m.png" />
+    <title>Markdown Editor</title>
+
+    <!-- Font Awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css"
+    />
+
+    <!-- CodeMirror 5 (CDN) -->
+    <link rel="stylesheet" href="./libs/codemirror.min.css" />
+    <link rel="stylesheet" href="./libs/neo.min.css" />
+
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="container">
+      <div class="toolbar">
+        <button type="button" class="btn" id="bold" title="Bold">
+          <i class="fas fa-bold"></i>
+        </button>
+        <button type="button" class="btn" id="italic">
+          <i class="fas fa-italic"></i>
+        </button>
+        <button type="button" class="btn" id="heading" title="Heading">
+          <i class="fas fa-heading"></i>
+        </button>
+        <button type="button" class="btn" id="link" title="Link">
+          <i class="fas fa-link"></i>
+        </button>
+        <button type="button" class="btn" id="list" title="List">
+          <i class="fas fa-list"></i>
+        </button>
+        <button type="button" class="btn" id="ol" title="Ordered List">
+          <i class="fas fa-list-ol"></i>
+        </button>
+      </div>
+
+      <!-- Editor and preview-->
+      <main class="editor-and-preview">
+        <div class="editor-panel">
+          <div id="editor" class="editor"></div>
+        </div>
+        <div class="preview-panel">
+          <div id="preview" class="preview"></div>
+        </div>
+      </main>
+    </div>
+
+    <!-- Libs -->
+    <script src="./libs/codemirror.min.js"></script>
+    <script src="./libs/markdown.min.js"></script>
+    <script src="./libs/marked.min.js"></script>
+    <script src="./libs/purify.min.js"></script>
+
+    <script src="./renderer.js"></script>
+  </body>
+</html>
